@@ -11,7 +11,7 @@
   "dependencies": {
     "@ai-sdk/openai": "^2.0.68",
     "ai": "^5.0.95",
-    "next": "16.0.3",
+    "next": "16.0.10",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "zustand": "^5.0.8"
